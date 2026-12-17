@@ -13,7 +13,7 @@
 }
 
 .modal_is-open {
-    visibility: visible;
+    visibility: hidden;
 }
 
 .modal__container {
@@ -40,7 +40,7 @@
 .modal__close-button:hover {
     background: url(../images/close_icon_hover.svg);
     color: rgba(33, 33, 33, 1);
-    
+
 }
 
 .modal__tittle {
@@ -74,7 +74,7 @@
     width: 100%;
     padding: 16px 12px;
     border-radius: 8px;
-    border: 1px solid rgba(33, 33, 33, 0.4); 
+    border: 1px solid rgba(33, 33, 33, 0.4);
     box-sizing: border-box;
 }
 
@@ -104,7 +104,7 @@
 
 @media screen and (max-width: 627px) {
     .modal__submit-button {
-        max-width: none; 
+        max-width: none;
         width: 100%;
     }
 
