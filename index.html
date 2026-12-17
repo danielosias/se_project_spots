@@ -11,7 +11,7 @@
 <body>
     <div class="page">
         <header class="header">
-            <img src="./images/Logo.svg" alt="Spot logo" class="logo__header">
+            <img src="./images/Logo.svg" alt="Spot logo" class="header__logo">
         </header>
         <main class="content">
             <section class="profile page__section">
@@ -20,11 +20,11 @@
                     <h1 class="profile__name">Bessie Coleman</h1>
                     <p class="profile__description">Civil Aviator</p>
                     <button  type="button" class="profile__edit-button">
-                    <img src="./images/pencil2.svg" alt="Pencil icon">Edit Profile 
+                    <img src="./images/pencil2.svg" alt="Pencil icon">Edit Profile
                 </button>
                 </div>
                 <button  type="button" class="profile__add-button">
-                    <img src="./images/add_button.svg" alt="Add icon">New Post 
+                    <img src="./images/add_button.svg" alt="Add icon">New Post
                 </button>
             </section>
             <section class="cards page__section">
@@ -79,22 +79,22 @@
                 <p class="footer__copyright">2023 &copy; Spots</p>
             </div>
         </footer>
-        <div class="modal ">
+        <div class="modal modal_is-open">
             <div class="modal__container">
                 <button type="button" class="modal__close-button"></button>
                 <h2 class="modal__tittle">Edit Profile</h2>
                 <form class="modal__form">
                     <label for="profile-name-input" class="modal__label">
                         Name
-                        <input id="profile-name-input" 
-                        type="text" 
+                        <input id="profile-name-input"
+                        type="text"
                         class="modal__input"
                         placeholder="Type your name">
                     </label>
                     <label for="profile-description-input" class="modal__label">
                         Description
-                        <input id="profile-description-input" 
-                        type="text" 
+                        <input id="profile-description-input"
+                        type="text"
                         class="modal__input"
                         placeholder="Describe yourself">
                     </label>
@@ -109,15 +109,15 @@
                 <form class="modal__form">
                     <label for="image-link-input" class="modal__label">
                         Image link
-                        <input id="image-link-input" 
-                        type="url" 
+                        <input id="image-link-input"
+                        type="url"
                         class="modal__input"
                         placeholder="Paste a link to the picture">
                     </label>
                     <label for="caption-input" class="modal__label">
                         Caption
-                        <input id="caption-input" 
-                        type="text" 
+                        <input id="caption-input"
+                        type="text"
                         class="modal__input"
                         placeholder="Type your caption">
                     </label>
@@ -127,4 +127,4 @@
         </div>
     </div>
 </body>
-</html>    
+</html>
