@@ -1,0 +1,117 @@
+.modal {
+    visibility: hidden;
+    background-color: #00000080;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+.modal_is-open {
+    visibility: visible;
+}
+
+.modal__container {
+    max-width: 730px;
+    width: 100%;
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 32px 50px;
+    position: relative;
+}
+
+.modal__close-button {
+    position: absolute;
+    top: 32px;
+    right: 50px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: url(../images/close_icon.svg);
+    background-position: center;
+    color: rgba(33, 33, 33, 1);
+}
+
+.modal__close-button:hover {
+    background: url(../images/close_icon_hover.svg);
+    color: rgba(33, 33, 33, 1);
+    
+}
+
+.modal__tittle {
+    margin: 0 0 32px;
+    font-family: poppins, sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(33, 33, 33, 1);
+}
+
+.modal__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal__label {
+    margin: 0 0 32px;
+    font-family: poppins, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: rgba(33, 33, 33, 0.7);
+}
+
+.modal__input {
+    display: block;
+    margin: 8px 0 0;
+    width: 100%;
+    padding: 16px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(33, 33, 33, 0.4); 
+    box-sizing: border-box;
+}
+
+.modal__input::placeholder {
+    color: rgba(33, 33, 33, 0.3);
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.modal__input:hover {
+    border: 1px solid rgba(33, 33, 33, 1);
+}
+
+.modal__submit-button {
+    width: 156px;
+    padding: 18px 32px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgba(33, 33, 33, 1);
+    font-family: poppins, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(252, 245, 229, 1);
+}
+
+@media screen and (max-width: 627px) {
+    .modal__submit-button {
+        max-width: none; 
+        width: 100%;
+    }
+
+    .modal__tittle {
+        margin: 0 0 24px;
+        font-size: 32px;
+    }
+}
+
+
